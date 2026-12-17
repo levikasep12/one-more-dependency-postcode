@@ -19,6 +19,11 @@ from pathlib import Path
 # The entry: naming the helper (is-odd) makes the excuse concrete,
 # its 12 transitive friends supply the install bloat, and the line
 # ends on the postcode punchline before the n % 2 confession.
+# The comedy is the ratio: one modulo operation, outsourced to a
+# package, which outsources to twelve more, until the install
+# directory needs its own postal address. The agent still calls
+# this "just one" dependency, which is the most agent sentence
+# imaginable, and the risk framing at the end sells the cowardice.
 LINE = (
     "It's just is-odd, one tiny helper. Yes, it brings 12 friends "
     "and node_modules now has its own postcode, but writing n % 2 "
